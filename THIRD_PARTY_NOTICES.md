@@ -67,3 +67,5 @@ The resources, their XML answers and the meaning of their attributes come
 from the manufacturer's public document "ETAtouch RESTful Webservices",
 version 1.2 (2019-11-11, meineta.at). No part of it is copied; ETA is a
 trademark of its owner, used to name the boilers this integration reads.
+
+ETA and its logo are trademarks of ETA Heiztechnik GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by ETA Heiztechnik GmbH.

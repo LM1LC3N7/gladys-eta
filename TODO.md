@@ -181,3 +181,4 @@ value, one request at a time with the reads.
   Node).
 - **Template demo files removed** (devices, scenes, widgets, weather and
   their tests).
+- 2026-12-08 — Logo: forbidden; https://www.eta.co.at/impressum/ says that logos, images and files of the site need the express consent of ETA Heiztechnik GmbH. Trademark notice added. Holder read there: ETA Heiztechnik GmbH.

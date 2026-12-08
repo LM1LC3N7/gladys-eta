@@ -150,3 +150,5 @@ so.
   device's.
 - **"reduced mode"**: update the ETAtouch software to get the exact names
   and kinds.
+
+ETA and its logo are trademarks of ETA Heiztechnik GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by ETA Heiztechnik GmbH.

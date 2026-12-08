@@ -86,3 +86,5 @@ document "ETAtouch RESTful Webservices" 1.2.
 ## License
 
 Apache-2.0 (see `LICENSE`).
+
+ETA and its logo are trademarks of ETA Heiztechnik GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by ETA Heiztechnik GmbH.

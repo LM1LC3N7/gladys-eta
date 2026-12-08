@@ -160,3 +160,5 @@ signale.
   d'un autre appareil.
 - **« mode réduit »** : mettez à jour le logiciel de l'ETAtouch pour avoir
   les noms et les types exacts.
+
+ETA et son logo sont des marques d'ETA Heiztechnik GmbH. Cette intégration est non officielle, sans lien avec ETA Heiztechnik GmbH ni approuvée par ETA Heiztechnik GmbH.
